@@ -1,0 +1,31 @@
+{
+  "intrinsic_dim": {
+    "pca_90pct": 2,
+    "pca_95pct": 4,
+    "twoNN_estimate": 3.2009658942524433,
+    "latent_dim": 16
+  },
+  "interpolation": {
+    "same_class_mse": 0.14169962438090042,
+    "diff_class_mse": 0.12793509641826445,
+    "ratio": 0.902861224771946
+  },
+  "classification": {
+    "autoencoder": {
+      "mean_accuracy": 0.32,
+      "std_accuracy": 0.060000000000000005
+    },
+    "handcrafted": {
+      "mean_accuracy": 0.38999999999999996,
+      "std_accuracy": 0.04898979485566357
+    }
+  },
+  "reconstruction_mse": 0.12784078875814683,
+  "dataset": {
+    "n_sims_per_class": 20,
+    "grid_size": 48,
+    "steps": 1200,
+    "n_frames": 15,
+    "n_classes": 5
+  }
+}
